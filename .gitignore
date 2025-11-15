@@ -1,0 +1,50 @@
+# Vendor directories
+vendor/
+node_modules/
+
+# Environment files (sensitive)
+.env
+.env.local
+.env.production
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Cache and temporary files
+cache/
+tmp/
+temp/
+*.tmp
+
+# OS generated files
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Composer
+composer.lock
+composer.phar
+
+# NPM
+package-lock.json
+yarn.lock
+
+# Session files
+sessions/
+
+# Uploaded files (if any)
+uploads/
+public/uploads/
